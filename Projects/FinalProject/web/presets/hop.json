@@ -1,0 +1,72 @@
+{
+ "name": "hop",
+ "title": "Hop",
+ "description": "Crouch, spring along an arc, squash on landing, settle.",
+ "principles": [
+  "anticipation",
+  "squash_stretch",
+  "arcs",
+  "follow_through",
+  "secondary_action"
+ ],
+ "applies_to": {
+  "kinds": [
+   "rigid"
+  ],
+  "not_twins": [
+   "peaches"
+  ]
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "motion": "translate_arc",
+   "label": "Hop along an arc",
+   "dx": 1.1,
+   "dy": 0,
+   "arc": 0.9,
+   "tilt": 10,
+   "duration": 0.55,
+   "ease": "easeInOutSine",
+   "anticipation": {
+    "amount": 0.18,
+    "duration": 0.28
+   },
+   "follow_through": {
+    "overshoot": 0.12,
+    "damping": 5,
+    "duration": 0.45
+   },
+   "secondary": [
+    "shadow"
+   ]
+  },
+  {
+   "id": "s2",
+   "motion": "squash_stretch",
+   "label": "Stretch in the air",
+   "amount": 0.18,
+   "axis": "y",
+   "anchor": "center",
+   "peak": 0.4,
+   "duration": 0.55,
+   "at": {
+    "with": "s1"
+   }
+  },
+  {
+   "id": "s3",
+   "motion": "squash_stretch",
+   "label": "Squash on landing",
+   "amount": -0.24,
+   "axis": "y",
+   "anchor": "base",
+   "peak": 0.35,
+   "duration": 0.24,
+   "at": {
+    "after": "s1",
+    "offset": -0.04
+   }
+  }
+ ]
+}

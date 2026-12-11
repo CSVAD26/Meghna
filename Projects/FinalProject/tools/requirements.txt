@@ -1,0 +1,8 @@
+# deps live in the shared MAT236/.venv (see README). Needed by tools/segment.py:
+numpy
+pillow
+opencv-python-headless
+torch
+torchvision
+termcolor
+# plus: pip install --no-deps simple-lama-inpainting fire

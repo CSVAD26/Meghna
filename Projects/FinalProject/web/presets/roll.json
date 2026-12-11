@@ -1,0 +1,39 @@
+{
+ "name": "roll",
+ "title": "Roll",
+ "description": "Wind back, roll forward ease-in/ease-out, overshoot and settle.",
+ "principles": [
+  "anticipation",
+  "arcs",
+  "slow_in_out",
+  "follow_through",
+  "timing"
+ ],
+ "applies_to": {
+  "kinds": [
+   "rigid"
+  ],
+  "twins": [
+   "peaches"
+  ]
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "motion": "roll",
+   "label": "Roll forward",
+   "dx": 2.2,
+   "duration": 1.2,
+   "ease": "easeInOutCubic",
+   "anticipation": {
+    "amount": 0.15,
+    "duration": 0.3
+   },
+   "follow_through": {
+    "overshoot": 0.06,
+    "damping": 4,
+    "duration": 0.5
+   }
+  }
+ ]
+}

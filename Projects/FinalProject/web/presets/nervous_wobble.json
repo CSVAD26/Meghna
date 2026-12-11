@@ -1,0 +1,48 @@
+{
+ "name": "nervous_wobble",
+ "title": "Nervous wobble",
+ "description": "Procedural, noise-driven jitter that builds and fades. Straight-ahead, not keyframed.",
+ "principles": [
+  "straight_ahead",
+  "timing",
+  "secondary_action"
+ ],
+ "applies_to": {
+  "kinds": [
+   "rigid",
+   "hanging"
+  ],
+  "not_twins": [
+   "peaches",
+   "hanging_phone"
+  ]
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "motion": "wobble",
+   "label": "Jitter (procedural)",
+   "amp_deg": 3.5,
+   "amp_px": 0.03,
+   "freq": 11,
+   "decay": 0.35,
+   "duration": 2.2
+  },
+  {
+   "id": "s2",
+   "motion": "squash_stretch",
+   "label": "Tense up",
+   "amount": -0.05,
+   "axis": "y",
+   "anchor": "base",
+   "peak": 0.5,
+   "duration": 1.0,
+   "at": {
+    "with": "s1"
+   }
+  }
+ ],
+ "settings": {
+  "weight": "light"
+ }
+}

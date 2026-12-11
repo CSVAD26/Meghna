@@ -1,0 +1,134 @@
+{
+  "_comment": "One entry per source image. 'rect' = [x0,y0,x1,y1] loose box around the object in source-image pixels (GrabCut seed). 'pivot' = [px,py] in 0..1 object-local coords, (0.5,1) = bottom-centre. 'kind' is metadata the DSL can use (rigid | hanging).",
+  "twins": [
+    {
+      "id": "chess_pawn",
+      "title": "Chess pawn",
+      "image": "chess_piece.jpeg",
+      "objects": [
+        {
+          "id": "pawn",
+          "rect": [
+            285,
+            275,
+            455,
+            565
+          ],
+          "pivot": [
+            0.5,
+            0.97
+          ],
+          "kind": "rigid",
+          "grow": 35
+        }
+      ]
+    },
+    {
+      "id": "dice",
+      "title": "Dice",
+      "image": "dice.jpeg",
+      "objects": [
+        {
+          "id": "die_front",
+          "rect": [
+            420,
+            312,
+            575,
+            465
+          ],
+          "pivot": [
+            0.5,
+            0.95
+          ],
+          "kind": "rigid",
+          "convex": true,
+          "grow": 45
+        }
+      ]
+    },
+    {
+      "id": "hanging_apple",
+      "title": "Hanging apple",
+      "image": "hanging_apple.jpeg",
+      "objects": [
+        {
+          "id": "apple",
+          "rect": [
+            248,
+            522,
+            480,
+            755
+          ],
+          "pivot": [
+            0.5,
+            0.0
+          ],
+          "kind": "hanging",
+          "convex": true,
+          "grow": 35
+        }
+      ]
+    },
+    {
+      "id": "hanging_phone",
+      "title": "Hanging phone",
+      "image": "hanging_phone.jpeg",
+      "objects": [
+        {
+          "id": "phone",
+          "rect": [
+            292,
+            0,
+            432,
+            640
+          ],
+          "pivot": [
+            0.5,
+            0.0
+          ],
+          "kind": "hanging",
+          "grow": 41
+        }
+      ]
+    },
+    {
+      "id": "peaches",
+      "title": "Peaches on table",
+      "image": "apples_on_table.jpeg",
+      "objects": [
+        {
+          "id": "peach_left",
+          "rect": [
+            248,
+            755,
+            372,
+            878
+          ],
+          "pivot": [
+            0.5,
+            0.92
+          ],
+          "kind": "rigid",
+          "convex": true,
+          "grow": 27
+        },
+        {
+          "id": "peach_right",
+          "rect": [
+            352,
+            708,
+            464,
+            818
+          ],
+          "pivot": [
+            0.5,
+            0.92
+          ],
+          "kind": "rigid",
+          "convex": true,
+          "grow": 27
+        }
+      ]
+    }
+  ]
+}

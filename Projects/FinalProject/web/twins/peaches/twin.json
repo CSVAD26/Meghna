@@ -1,0 +1,37 @@
+{
+  "id": "peaches",
+  "title": "Peaches on table",
+  "size": [
+    735,
+    1019
+  ],
+  "background": "background.png",
+  "objects": [
+    {
+      "id": "peach_left",
+      "src": "peach_left.png",
+      "x": 261,
+      "y": 765,
+      "w": 98,
+      "h": 102,
+      "pivot": [
+        0.5,
+        0.92
+      ],
+      "kind": "rigid"
+    },
+    {
+      "id": "peach_right",
+      "src": "peach_right.png",
+      "x": 364,
+      "y": 720,
+      "w": 88,
+      "h": 89,
+      "pivot": [
+        0.5,
+        0.92
+      ],
+      "kind": "rigid"
+    }
+  ]
+}

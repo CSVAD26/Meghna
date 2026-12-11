@@ -1,0 +1,24 @@
+{
+  "id": "chess_pawn",
+  "title": "Chess pawn",
+  "size": [
+    736,
+    736
+  ],
+  "background": "background.png",
+  "objects": [
+    {
+      "id": "pawn",
+      "src": "pawn.png",
+      "x": 295,
+      "y": 286,
+      "w": 148,
+      "h": 269,
+      "pivot": [
+        0.5,
+        0.97
+      ],
+      "kind": "rigid"
+    }
+  ]
+}

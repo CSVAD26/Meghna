@@ -1,0 +1,75 @@
+{
+ "name": "fall_bounce",
+ "title": "Fall and bounce",
+ "description": "Tremble, drop with a stretch, squash on the floor, bounce.",
+ "principles": [
+  "anticipation",
+  "squash_stretch",
+  "slow_in_out",
+  "timing",
+  "exaggeration"
+ ],
+ "applies_to": {
+  "kinds": [
+   "hanging"
+  ],
+  "not_twins": [
+   "hanging_phone"
+  ]
+ },
+ "steps": [
+  {
+   "id": "s0",
+   "motion": "wobble",
+   "label": "Tremble (anticipation)",
+   "amp_deg": 3,
+   "amp_px": 0.01,
+   "freq": 14,
+   "duration": 0.5
+  },
+  {
+   "id": "s1",
+   "motion": "translate_arc",
+   "label": "Fall (slow in)",
+   "dx": 0,
+   "dy": "floor",
+   "duration": 0.75,
+   "ease": "easeInQuad",
+   "follow_through": {
+    "overshoot": 0.3,
+    "damping": 5,
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "s2",
+   "motion": "squash_stretch",
+   "label": "Stretch while falling",
+   "amount": 0.3,
+   "axis": "y",
+   "anchor": "center",
+   "peak": 0.85,
+   "duration": 0.75,
+   "at": {
+    "with": "s1"
+   }
+  },
+  {
+   "id": "s3",
+   "motion": "squash_stretch",
+   "label": "Squash on impact",
+   "amount": -0.3,
+   "axis": "y",
+   "anchor": "base",
+   "peak": 0.3,
+   "duration": 0.3,
+   "at": {
+    "after": "s1",
+    "offset": -0.03
+   }
+  }
+ ],
+ "settings": {
+  "weight": "medium"
+ }
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Principled Motion · DSL playground</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Principles of Animation Motion</h1>
+    <label>Image <select id="twinSel"></select></label>
+  </header>
+
+  <main>
+    <aside id="left">
+      <h2>Presets</h2>
+      <div id="presets"></div>
+      <label class="row">Choose object <select id="targetSel"></select></label>
+    </aside>
+
+    <section id="center">
+      <div id="stageWrap"><canvas id="stage"></canvas></div>
+      <div id="transport">
+        <button id="play" title="Play / pause (space)">▶</button>
+        <button id="replay" title="Back to the start, paused">↺</button>
+        <input id="scrub" type="range" min="0" max="1000" value="0">
+        <span id="time">0.00 / 0.00s</span>
+        <label><input id="loop" type="checkbox"> loop</label>
+        <label><input id="handles" type="checkbox" checked> pivots</label>
+        <button id="exportGif" title="Download the animation as a GIF">Export GIF</button>
+      </div>
+      <p class="hint">The orange pivot dot shows while paused. At the start (0.00s) you can drag it to change where an object rotates / squashes from.</p>
+    </section>
+
+    <aside id="right">
+      <h2>Principles <small>(A/B switches)</small></h2>
+      <div id="controls">
+        <label><input type="checkbox" data-k="anticipation"> Anticipation</label>
+        <label><input type="checkbox" data-k="follow_through"> Follow-through</label>
+        <label><input type="checkbox" data-k="squash_stretch"> Squash &amp; stretch</label>
+        <label><input type="checkbox" data-k="secondary"> Secondary action</label>
+        <label class="row">Exaggeration <input id="exag" type="range" min="0" max="2" step="0.05"><output id="exagOut"></output></label>
+        <label class="row">Weight <select id="weight"><option>light</option><option>medium</option><option>heavy</option></select></label>
+      </div>
+
+      <h2>Steps</h2>
+      <ol id="steps"></ol>
+
+      <h2>Script <small>(the DSL, editable)</small></h2>
+      <textarea id="json" spellcheck="false"></textarea>
+      <div class="row"><button id="apply">Apply</button><span id="msg"></span></div>
+    </aside>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

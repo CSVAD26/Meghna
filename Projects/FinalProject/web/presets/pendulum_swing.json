@@ -1,0 +1,27 @@
+{
+ "name": "pendulum_swing",
+ "title": "Pendulum swing",
+ "description": "A damped swing about the pivot: arcs plus follow-through.",
+ "principles": [
+  "arcs",
+  "follow_through",
+  "slow_in_out",
+  "timing"
+ ],
+ "applies_to": {
+  "kinds": [
+   "hanging"
+  ]
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "motion": "swing",
+   "label": "Swing and settle",
+   "deg": 26,
+   "cycles": 3,
+   "damping": 2.2,
+   "duration": 3.6
+  }
+ ]
+}

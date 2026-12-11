@@ -1,0 +1,71 @@
+{
+ "name": "heavy_drop",
+ "title": "Heavy drop",
+ "description": "Slow lift, a held beat, then a fast drop with a big squash.",
+ "principles": [
+  "timing",
+  "squash_stretch",
+  "exaggeration",
+  "slow_in_out"
+ ],
+ "applies_to": {
+  "kinds": [
+   "rigid"
+  ],
+  "not_twins": [
+   "peaches"
+  ]
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "motion": "translate_arc",
+   "label": "Heave upward (slow out)",
+   "dx": 0,
+   "dy": -0.7,
+   "duration": 0.7,
+   "ease": "easeOutCubic"
+  },
+  {
+   "id": "s2",
+   "motion": "hold",
+   "label": "Hang for a beat",
+   "duration": 0.25
+  },
+  {
+   "id": "s3",
+   "motion": "translate_arc",
+   "label": "Drop (fast in)",
+   "dx": 0,
+   "dy": 0.7,
+   "duration": 0.22,
+   "ease": "easeInCubic",
+   "follow_through": {
+    "overshoot": 0.5,
+    "damping": 4,
+    "duration": 0.5
+   },
+   "secondary": [
+    "shadow"
+   ]
+  },
+  {
+   "id": "s4",
+   "motion": "squash_stretch",
+   "label": "Squash on impact",
+   "amount": -0.35,
+   "axis": "y",
+   "anchor": "base",
+   "peak": 0.3,
+   "duration": 0.35,
+   "at": {
+    "after": "s3",
+    "offset": -0.02
+   }
+  }
+ ],
+ "settings": {
+  "weight": "heavy",
+  "exaggeration": 1.3
+ }
+}

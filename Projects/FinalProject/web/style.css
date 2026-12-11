@@ -1,0 +1,62 @@
+/* palette + type taken from Project2 (Books_N_Movies): warm dark UI, Courier New, gold / green/blue accents */
+:root {
+  --bg: #12100e; --panel: #191612; --grid: #2a251f; --axis: #6f6657;
+  --text: #ece3d0; --mute: #948a78; --gold: #e0a23b; --green: #6bbfa8; --warn: #e2674a;
+  --input: #0e0c0a; --gold-dim: #5e4a223c; /* the fill of the selected preset (was #4a3a1c, made lighter) */
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font: 13px/1.45 "Courier New", Courier, monospace; }
+
+header { display: flex; align-items: baseline; justify-content: space-between; padding: 14px 20px 12px; border-bottom: 1px solid var(--grid); }
+h1 { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; margin: 0; font-weight: 700; }
+h1 span { color: var(--mute); font-weight: 400; letter-spacing: .04em; text-transform: none; margin-left: 10px; }
+h2 { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--mute); margin: 18px 0 8px; font-weight: 700; }
+h2 small { letter-spacing: 0; text-transform: none; font-weight: 400; }
+
+main { display: grid; grid-template-columns: 230px 1fr 360px; gap: 16px; padding: 16px 20px; align-items: start; }
+aside, #center { background: var(--panel); border: 1px solid var(--grid); border-radius: 3px; padding: 2px 14px 14px; }
+#center { padding: 14px; }
+#stageWrap { display: flex; justify-content: center; background: var(--input); border: 1px solid var(--grid); border-radius: 3px; padding: 10px; }
+canvas { max-width: 100%; }
+
+button, select, textarea, input { font-family: inherit; }
+button, select { font-size: 12px; color: var(--text); background: var(--input); border: 1px solid var(--axis); border-radius: 3px; padding: 4px 9px; cursor: pointer; outline: none; }
+button:hover, select:hover, select:focus { border-color: var(--text); }
+input[type=checkbox] { accent-color: var(--gold); }
+input[type=range] { accent-color: var(--gold); }
+
+#transport { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+#scrub { flex: 1; }
+#play, #replay { width: 34px; padding: 4px 0; color: var(--gold); border-color: var(--gold); }
+#exportGif { color: var(--green); border-color: var(--green); min-width: 86px; white-space: nowrap; }
+#exportGif:disabled { opacity: .6; cursor: progress; }
+#time { color: var(--mute); font-variant-numeric: tabular-nums; min-width: 128px; }
+.hint { color: var(--mute); font-size: 11.5px; margin: 10px 0 0; }
+.row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+#controls label:not(.row) { display: block; margin: 5px 0; }
+
+.preset { display: block; width: 100%; text-align: left; margin: 7px 0; padding: 9px 10px; background: var(--input); border-color: var(--grid); }
+.preset b { display: block; letter-spacing: .04em; }
+.preset small { color: var(--mute); display: block; margin: 3px 0 5px; font-size: 11.5px; }
+.preset.on { border-color: var(--gold); background: var(--gold-dim); }
+.preset.on b { color: var(--gold); }
+
+.chip { display: inline-block; font-size: 10.5px; color: var(--mute); border: 1px solid var(--grid); border-radius: 3px; padding: 0 6px; margin: 3px 4px 0 0; }
+.preset.on .chip, #steps li.now .chip { color: var(--text); border-color: var(--axis); }
+
+#steps { padding: 0; margin: 0; list-style: none; }
+#steps li { background: var(--input); border: 1px solid var(--grid); border-radius: 3px; padding: 7px 9px; margin: 6px 0; }
+#steps li.off { opacity: .4; }
+#steps li.now { border-color: var(--green); }
+#steps .top { display: flex; align-items: center; gap: 6px; }
+#steps .top b { flex: 1; font-weight: 700; }
+#steps .t { color: var(--mute); font-size: 11px; font-variant-numeric: tabular-nums; }
+#steps button { padding: 0 6px; line-height: 18px; border-color: var(--grid); color: var(--mute); }
+#steps button:hover { color: var(--text); border-color: var(--axis); }
+
+textarea { width: 100%; height: 300px; font-size: 11.5px; line-height: 1.4; background: var(--input); color: var(--text); border: 1px solid var(--axis); border-radius: 3px; padding: 8px; resize: vertical; outline: none; }
+textarea:focus { border-color: var(--text); }
+#apply { color: var(--green); border-color: var(--green); }
+#msg { font-size: 11.5px; color: var(--mute); }
+#msg.err { color: var(--warn); white-space: pre-wrap; }
+@media (max-width: 1100px) { main { grid-template-columns: 1fr; } }

@@ -1,0 +1,43 @@
+{
+ "name": "stretch_bounce",
+ "title": "Stretch bounce",
+ "description": "Pulled down from the bottom and let go: a big stretch, then squash and stretch that shrink each time, always hanging from the top, then a little swing.",
+ "principles": [
+  "squash_stretch",
+  "follow_through",
+  "arcs",
+  "timing"
+ ],
+ "applies_to": {
+  "kinds": [
+   "hanging"
+  ]
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "motion": "elastic",
+   "label": "Pull, release, bounce",
+   "amount": 0.55,
+   "axis": "y",
+   "anchor": "top",
+   "pull": 0.22,
+   "cycles": 3,
+   "damping": 3.2,
+   "duration": 2.6
+  },
+  {
+   "id": "s2",
+   "motion": "swing",
+   "label": "Little swing at the end",
+   "deg": 7,
+   "cycles": 2.5,
+   "damping": 2.5,
+   "duration": 1.8,
+   "at": {
+    "after": "s1",
+    "offset": -1.2
+   }
+  }
+ ]
+}
