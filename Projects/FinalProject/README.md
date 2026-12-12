@@ -3,7 +3,7 @@
 ## Materials
 
 - **Presentation:** [Principled Motion slides on Canva](https://canva.link/5whs1nbja7fwi1b)
-- **Video demo:** link coming soon <!-- TODO: paste the video link here once it is recorded -->
+- **Video demo:** [Principles of Animation - Motion DSL](https://youtu.be/oLXS8D1LpLc)
 
 ## Description
 
